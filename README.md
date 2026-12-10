@@ -5,11 +5,12 @@
 Dockframe is a small macOS utility: the Dock hides when windows cover it and
 reappears the moment there's space, plus keyboard-driven window placement.
 
-**[Download for Mac](https://waclawczyk.net/dockframe/)** — Version 1.0 ·
+**[Download for Mac](https://github.com/Waacl/dockframe/releases/latest/download/Dockframe.dmg)** — Version 1.0 ·
 macOS 26 or later · Apple silicon & Intel
 
-*(Signed with a Developer ID and notarized by Apple. The DMG for each release
-is also attached to the [Releases](../../releases) page of this repository.)*
+*(Signed with a Developer ID and notarized by Apple. The link above always
+fetches the newest version; every release lives on the
+[Releases](../../releases) page.)*
 
 ## What it does
 
@@ -43,7 +44,9 @@ telemetry. It does what it does entirely on your Mac.
 Quit Dockframe from its menu-bar item, drag it to the Trash, then remove it
 from **System Settings → Privacy & Security → Accessibility**.
 
-## Support
+## Website & support
+
+Product page: [waclawczyk.net/dockframe](https://waclawczyk.net/dockframe/)
 
 Questions, bug reports, or feedback:
 [dockframe@waclawczyk.net](mailto:dockframe@waclawczyk.net)
